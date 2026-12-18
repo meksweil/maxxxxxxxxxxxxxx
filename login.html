@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — INNOVATE</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg-navy: #07111e;
+      --card-navy: #0b192c;
+      --border-subtle: #162a45;
+      --accent-cyan: #29a3e5;
+      --accent-cyan-hover: #47b5f0;
+      --text-white: #ffffff;
+      --text-muted: #b0bec5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-navy);
+      color: var(--text-white);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 6%;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .logo {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--text-white);
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 32px;
+    }
+
+    nav a {
+      color: var(--text-white);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent-cyan);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .login-card {
+      background-color: var(--card-navy);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      padding: 42px 36px;
+      width: 100%;
+      max-width: 440px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .pill-badge {
+      display: inline-block;
+      border: 1.5px solid var(--accent-cyan);
+      color: var(--accent-cyan);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+      line-height: 1.5;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text-white);
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 999px;
+      border: 2px solid transparent;
+      background-color: #ffffff;
+      color: #07111e;
+      font-size: 0.95rem;
+      font-weight: 500;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 0 3px rgba(41, 163, 229, 0.25);
+    }
+
+    .options-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 16px 0 24px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .remember-me {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .remember-me input {
+      accent-color: var(--accent-cyan);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 14px;
+      border-radius: 999px;
+      border: none;
+      background-color: var(--accent-cyan);
+      color: #07111e;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s, transform 0.1s;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--accent-cyan-hover);
+    }
+
+    .btn-submit:active {
+      transform: scale(0.99);
+    }
+
+    .toggle-auth {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .toggle-auth a {
+      color: var(--accent-cyan);
+      font-weight: 600;
+      text-decoration: none;
+      margin-left: 4px;
+    }
+
+    .toggle-auth a:hover {
+      text-decoration: underline;
+    }
+
+    .alert-msg {
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      margin-bottom: 18px;
+      display: none;
+      line-height: 1.4;
+    }
+
+    .error-msg {
+      background-color: rgba(239, 68, 68, 0.15);
+      border: 1px solid #ef4444;
+      color: #fca5a5;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 14px;
+        padding: 16px 5%;
+      }
+      nav {
+        gap: 20px;
+      }
+      .login-card {
+        padding: 32px 22px;
+      }
+      h1 {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="explore.html" class="logo">INNOVATE</a>
+    <nav>
+      <a href="explore.html">Explore</a>
+      <a href="#">Solutions</a>
+      <a href="#">Innovation</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="login-card">
+      <div class="pill-badge">ACCESS. INNOVATE. LEAD.</div>
+      <h1>Welcome Back.</h1>
+      <p class="subtitle">Sign in to access your dashboard and manage your research.</p>
+
+      <div id="alert-box" class="alert-msg error-msg"></div>
+
+      <form id="auth-form">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="••••••••" minlength="6" required />
+        </div>
+
+        <div class="options-row">
+          <label class="remember-me">
+            <input type="checkbox" id="stay-logged-in" checked />
+            <span>Stay logged in</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn-submit" id="submit-btn">Sign In</button>
+      </form>
+
+      <div class="toggle-auth">
+        <span>Don't have an account?</span>
+        <a href="register.html">Register</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script>
+    const SUPABASE_URL = 'https://mirwgpnyhillfgreqrxm.supabase.co';
+    const SUPABASE_ANON_KEY = 'sb_publishable_u8qoUUy5qJQ0UjrjNdfQHQ_wLqxFXdh';
+    const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+    const alertBox = document.getElementById('alert-box');
+    const submitBtn = document.getElementById('submit-btn');
+
+    function showAlert(htmlMessage) {
+      alertBox.innerHTML = htmlMessage;
+      alertBox.style.display = 'block';
+    }
+
+    async function checkSession() {
+      const { data: { session } } = await supabaseClient.auth.getSession();
+      if (session) {
+        window.location.href = 'dashboard.html';
+      }
+    }
+    checkSession();
+
+    document.getElementById('auth-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      alertBox.style.display = 'none';
+      submitBtn.textContent = 'Signing in...';
+      submitBtn.disabled = true;
+
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+
+      const { data, error } = await supabaseClient.auth.signInWithPassword({
+        email,
+        password
+      });
+
+      if (error) {
+        if (error.message.toLowerCase().includes('invalid login credentials')) {
+          const encodedEmail = encodeURIComponent(email);
+          showAlert(
+            `Account not found or incorrect password. <a href="register.html?email=${encodedEmail}" style="color: #29a3e5; font-weight: 700; text-decoration: underline; margin-left: 4px;">Register right away →</a>`
+          );
+        } else {
+          showAlert(error.message);
+        }
+        submitBtn.textContent = 'Sign In';
+        submitBtn.disabled = false;
+      } else {
+        window.location.href = 'dashboard.html';
+      }
+    });
+  </script>
+</body>
+</html>

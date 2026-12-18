@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INNOVATE</title>
+
+    <!-- STYLE -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="root.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="responsive.css">
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="auth.js"></script>
+    <!-- INTRO ANIMATION -->
+    <div class="intro-screen">
+        <div class="intro-panel left-panel"></div>
+        <div class="intro-panel right-panel"></div>
+        <div class="intro-content">
+            <h1>INNOVATE</h1>
+            <p>GLOBAL KNOWLEDGE PLATFORM</p>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <h1><a href="index.html">INNOVATE</a></h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="innovation.html">Innovation</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <main>
+        <section class="exp-hero">
+            <div class="exp-hero-content">
+                <p class="sol-hr-label">
+                    INNOVATIVE SOLUTIONS
+                </p>
+                <h1>Building a Smarter, Better Future</h1>
+                <p class="hr-desc">
+                    Exploring new possibilities through innovation, technology, and meaningful solutions for tomorrow.
+                </p>
+                <a href="#sol-cate" class="hero-btn">Explore Solutions</a>
+            </div>
+            <div class="hero-img">
+                <img src="earth.png" alt="">
+            </div>
+        </section>
+        
+        <!-- SOLUTION CATEGORIES -->
+        <section class="solution-categories" id="sol-cate">
+            <div class="sol-section-container">
+                <div class="sol-section-heading">
+                    <span class="sol-section-label">OUR FOCUS</span>
+                    <h2>Turning Challenges Into Opportunities.</h2>
+                    <p>
+                        Exploring innovative approaches to address
+                        some of the world's most pressing challenges.
+                    </p>
+                </div>
+
+                <div class="solution-category-grid">
+                    <div class="solution-category-card">
+                        <span class="solution-number">01</span>
+                        <div class="solution-icon"></div>
+                        <h3>Environment</h3>
+                        <p>
+                            Creating sustainable solutions to protect
+                            ecosystems and reduce environmental impact.
+                        </p>
+                        <span class="solution-arrow">↗</span>
+                    </div>
+
+                    <div class="solution-category-card">
+                        <span class="solution-number">02</span>
+                        <div class="solution-icon"></div>
+                        <h3>Healthcare</h3>
+                        <p>
+                            Improving healthcare through accessible
+                            technology and medical innovation.
+                        </p>
+                        <span class="solution-arrow">↗</span>
+                    </div>
+
+                    <div class="solution-category-card">
+                        <span class="solution-number">03</span>
+                        <div class="solution-icon"></div>
+                        <h3>Technology</h3>
+                        <p>
+                            Developing smarter technologies to solve
+                            complex challenges in everyday life.
+                        </p>
+                        <span class="solution-arrow">↗</span>
+                    </div>
+
+                    <div class="solution-category-card">
+                        <span class="solution-number">04</span>
+                        <div class="solution-icon"></div>
+                        <h3>Energy</h3>
+                        <p>
+                            Advancing clean energy systems for a
+                            more sustainable future.
+                        </p>
+                        <span class="solution-arrow">↗</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FEATURED SOLUTIONS -->
+        <section class="featured-solutions">
+            <div class="sol-section-container">
+                <div class="featured-heading">
+                    <div class="sol-section-heading">
+                        <span class="sol-section-label">REAL-WORLD IMPACT</span>
+                        <h2>Innovations Making an Impact.</h2>
+                        <p>
+                            Discover how innovative ideas are being
+                            transformed into practical solutions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="featured-solution-list">
+                    <article class="featured-solution-card">
+                        <div class="featured-solution-image">
+                            <img src="assets/solar-energy.jpg"
+                                alt="Solar panels">
+                        </div>
+
+                        <div class="featured-solution-content">
+                            <span class="solution-tag">ENERGY</span>
+                            <h3>Advanced Solar Energy</h3>
+                            <p>
+                                Exploring next-generation solar technology
+                                to improve renewable energy efficiency.
+                            </p>
+                            <a href="#">Explore Solution ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="featured-solution-card">
+                        <div class="featured-solution-image">
+                            <img src="assets/smart-waste.jpg"
+                                alt="Smart waste management">
+                        </div>
+
+                        <div class="featured-solution-content">
+                            <span class="solution-tag">ENVIRONMENT</span>
+                            <h3>Smart Waste Management</h3>
+                            <p>
+                                Using smart systems to improve waste
+                                collection, sorting, and recycling.
+                            </p>
+                            <a href="#">Explore Solution ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="featured-solution-card">
+                        <div class="featured-solution-image">
+                            <img src="assets/ai-healthcare.jpg"
+                                alt="Healthcare technology">
+                        </div>
+
+                        <div class="featured-solution-content">
+                            <span class="solution-tag">HEALTHCARE</span>
+                            <h3>AI-Powered Healthcare</h3>
+                            <p>
+                                Applying artificial intelligence to
+                                support medical research and diagnosis.
+                            </p>
+                            <a href="#">Explore Solution ↗</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- BOTTOM QUOTE -->
+        <section class="solution-quote">
+            <div class="quote-content">
+                <span class="quote-label">A BETTER TOMORROW</span>
+                <h2>
+                    “Innovation is key to the future, but basic research is the key to future innovation.”
+                </h2>
+                <p>— Jerome I. Friedman ( Nobel Laureate in Physics, MIT )</p>
+            </div>
+        </section>
+
+
+        <footer>
+            <p>&copy; 2026 SMA Santo Kristoforus I. All rights reserved.</p>
+            <p>Created by <b>Maxwell Andersen Purnomo - Vanny Grace Virlencia</b></p>
+            <div class="sosmed-footer">
+                <a href="https://www.instagram.com/osis_smaxto1/" target="_blank" title="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"/></a>
+                <a href="mailto:sma.santo.kristoforus1@gmail.com" title="Email"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email"/></a>
+                <a href="https://www.kristo.sch.id" target="_blank" title="Website"><img src="https://cdn-icons-png.flaticon.com/512/841/841364.png" alt="Website"/></a>
+                <a href="https://www.youtube.com/@SMAXTO1_Official" target="_blank" title="YouTube"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"/></a>
+            </div>
+        </footer>
+    </main>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollTrigger/1.0.6/ScrollTrigger.min.js"></script>
+
+<!-- SCRIPT  -->
+<script src="script.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>

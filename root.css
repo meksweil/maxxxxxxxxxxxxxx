@@ -1,0 +1,48 @@
+:root {
+    --primary: #2563EB;
+    --primary-hover: #1D4ED8;
+
+    /* BACKGROUND */
+    --bg: #F4F6FA;
+    --white: #FFFFFF;
+    --dark: #0B1220;
+    --dark-sec: #17243A;
+
+    /* TEXT */
+    --text-sec: #64748B;
+    --text-muted: #CBD5E1;
+
+    /* ACCENT */
+    --accent: #38BDF8;
+
+    /* BORDER */
+    --border: #CBD5E1;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 24px;
+    --radius-xl: 20px;
+
+    /* TYPOGRAPHY */
+    --heading: 'Space Grotesk', sans-serif;
+    --body: 'Inter', sans-serif;
+
+    /* FONT SIZE */
+    --text-xs: 12px;
+    --text-sm: 14px;
+    --text-md: 16px;
+    --text-lg: 20px;
+    --text-xl: 24px;
+    --text-2xl: 32px;
+    --text-3xl: 48px;
+
+    /* SPACING */
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 32px;
+    --space-xl: 48px;
+    --space-2xl: 80px;
+
+    /* TRANSITION */
+    --transition: 0.3s ease;
+}

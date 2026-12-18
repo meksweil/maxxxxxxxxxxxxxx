@@ -1,0 +1,169 @@
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 55px 6%;
+        gap: 35px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-img {
+        width: 100%;
+    }
+
+    .hero-img img {
+        height: 280px;
+    }
+
+     .home-discover {
+        grid-template-columns: 1fr;
+        padding: var(--space-xl) 6%;
+    }
+
+    .research-card img {
+        height: 110px;
+    }
+
+    .spotlight-card {
+        height: 220px;
+    }
+
+     .featured-card {
+        height: 230px;
+    }
+
+    .featured-info {
+        padding: 20px;
+    }
+
+    .featured-info h2 {
+        font-size: var(--text-xl);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 900px) {
+    .solution-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-solution-card {
+        grid-template-columns: 220px 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .section-container {
+        width: 90%;
+    }
+
+    .solution-categories,
+    .featured-solutions {
+        padding: 60px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .solution-category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .solution-category-card {
+        min-height: 230px;
+    }
+
+    .featured-solution-card {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .featured-solution-image {
+        height: 190px;
+    }
+
+    .featured-solution-content {
+        padding: 5px;
+    }
+
+    .quote-content h2 {
+        font-size: 27px;
+    }
+
+    .solution-quote {
+        padding: 65px 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .breakthrough-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .future-content {
+        grid-template-columns: 1fr;
+    }
+
+    .future-image {
+        height: 280px;
+    }
+}
+
+@media (max-width: 600px) {
+    .breakthrough-section,
+    .future-section {
+        padding: 60px 0;
+    }
+
+    .breakthrough-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .breakthrough-image {
+        height: 200px;
+    }
+
+    .future-image {
+        height: 220px;
+    }
+
+    .future-item {
+        padding: 18px 0;
+    }
+
+    .quote-content h2 {
+        font-size: 25px;
+    }
+
+    .innovation-quote {
+        padding: 60px 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .article-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-container {
+        padding: 22px;
+    }
+
+    .modal-title {
+        font-size: 23px;
+    }
+}

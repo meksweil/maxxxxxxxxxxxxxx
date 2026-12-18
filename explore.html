@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INNOVATE</title>
+    
+    <!-- STYLE -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="root.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="responsive.css">
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- INTRO ANIMATION -->
+    <div class="intro-screen">
+        <div class="intro-panel left-panel"></div>
+        <div class="intro-panel right-panel"></div>
+        <div class="intro-content">
+            <h1>INNOVATE</h1>
+            <p>GLOBAL KNOWLEDGE PLATFORM</p>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <h1><a href="index.html">INNOVATE</a></h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="innovation.html">Innovation</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <main>
+        <section class="exp-hero">
+            <div class="exp-hero-content">
+                <p class="exp-hr-label">
+                    EXPLORE. DISCOVER. LEARN.
+                </p>
+                <h1>Expand Your Knowledge. Inspire Innovation.</h1>
+                <p class="hr-desc">
+                    Discover global challenges, scientific research, and innovations shaping our future.
+                </p>
+                <div class="search-wrapper">
+                    <input type="text" id="search" placeholder="Search article...">
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="earth.png" alt="">
+            </div>
+        </section>
+        <section class="exp-categories">
+            <hr>
+            <div class="section-heading">
+                <h1>Browse by Category</h1>
+            </div>
+
+            <div class="category-grid">
+                <a href="explore.html" class="exp-category-card">
+                    <div class="category-icon">
+                        <span></span>
+                        <span class="category-arrow">&rightarrow;</span>
+                    </div>
+                    <h2>Global Issues</h2>
+                    <p>Climate, pollution, and more.</p>
+                </a>
+
+                <a href="research.html" class="exp-category-card">
+                    <div class="category-icon">
+                        <span></span>
+                        <span class="category-arrow">&rightarrow;</span>
+                    </div>
+                    <h2>Research</h2>
+                    <p>Scientific studies and discoveries.</p>
+                </a>
+
+                <a href="solutions.html" class="exp-category-card">
+                    <div class="category-icon">
+                        <span></span>
+                        <span class="category-arrow">&rightarrow;</span>
+                    </div>
+                    <h2>Solutions</h2>
+                    <p>Ideas for a sustainable future.</p>
+                </a>
+
+                <a href="innovation.html" class="exp-category-card">
+                    <div class="category-icon">
+                        <span></span>
+                        <span class="category-arrow">&rightarrow;</span>
+                    </div>
+                    <h2>Innovation</h2>
+                    <p>Breakthrough technologies and more.</p>
+                </a>
+            </div>
+        </section>
+        <section class="exp-articles">
+            <hr>
+            <div class="section-heading">
+                <h1>Browse All Articles</h1>
+            </div>
+            <div class="filters">
+                <button data-cat="all" class="active">All</button>
+                <button data-cat="environment">Environment</button>
+                <button data-cat="energy">Energy</button>
+                <button data-cat="technology">Technology</button>
+            </div>
+            <!-- Article Cards -->
+            <div class="article-grid" id="article-grid">
+            </div>
+        </section>
+
+        <!-- Article Modal -->
+        <div class="article-modal" id="article-modal"
+            aria-hidden="true">
+
+            <div class="modal-container"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="modal-title">
+
+                <button type="button"
+                        class="modal-close"
+                        id="close-modal"
+                        aria-label="Close article">
+                    &times;
+                </button>
+
+                <div id="modal-content">
+                    <!-- Data Javascript -->
+                </div>
+
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 SMA Santo Kristoforus I. All rights reserved.</p>
+            <p>Created by <b>Maxwell Andersen Purnomo - Vanny Grace Virlencia</b></p>
+            <div class="sosmed-footer">
+                <a href="https://www.instagram.com/osis_smaxto1/" target="_blank" title="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"/></a>
+                <a href="mailto:sma.santo.kristoforus1@gmail.com" title="Email"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email"/></a>
+                <a href="https://www.kristo.sch.id" target="_blank" title="Website"><img src="https://cdn-icons-png.flaticon.com/512/841/841364.png" alt="Website"/></a>
+                <a href="https://www.youtube.com/@SMAXTO1_Official" target="_blank" title="YouTube"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"/></a>
+            </div>
+        </footer>
+    </main>
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollTrigger/1.0.6/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="auth.js"></script>
+
+<!-- SCRIPT  -->
+<script src="script.js"></script>
+<div id="community-articles"></div>
+<script src="auth.js"></script>
+
+
+<script>
+  const SUPABASE_URL = 'YOUR_PROJECT_URL';
+  const SUPABASE_ANON_KEY = 'YOUR_ANON_KEY';
+  const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+  async function loadPublicArticles() {
+    const container = document.getElementById('community-articles');
+    const { data, error } = await supabaseClient
+      .from('articles')
+      .select('*')
+      .order('created_at', { ascending: false });
+
+    if (error || !data || data.length === 0) return;
+
+    container.innerHTML = data.map(article => {
+      const date = new Date(article.created_at).toLocaleDateString('en-US', {
+        month: 'short', day: 'numeric', year: 'numeric'
+      });
+      return `
+        <article style="background:#0b192c; border:1px solid #162a45; border-radius:20px; padding:28px; margin-bottom:20px;">
+          <span style="color:#29a3e5; font-size:0.75rem; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;">
+            ${article.category}
+          </span>
+          <h3 style="color:#ffffff; font-size:1.4rem; margin:8px 0;">${article.title}</h3>
+          <p style="color:#b0bec5; font-size:0.95rem; line-height:1.6; margin-bottom:14px;">${article.summary}</p>
+          <details style="color:#ffffff; font-size:0.95rem; line-height:1.7; margin-bottom:16px;">
+            <summary style="color:#29a3e5; cursor:pointer; font-weight:600;">Read Full Article</summary>
+            <p style="margin-top:12px; white-space:pre-line; color:#e2e8f0;">${article.content}</p>
+          </details>
+          <div style="font-size:0.82rem; color:#94a3b8; border-top:1px solid #162a45; padding-top:12px;">
+            Published by <strong style="color:#ffffff;">${article.author_name}</strong> • ${date}
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  loadPublicArticles();
+</script>
+
+</body>
+</html>
